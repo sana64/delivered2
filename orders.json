@@ -1,366 +1,4306 @@
 [
   {
-    "date": "2026-12-01",
-    "day_of_week": "Вторник",
-    "price": 1122,
-    "order_number": "178683527",
-    "transport": "car",
-    "arrival_time": "13:30 - 14:00",
-    "addresses": [
-      { "sequence": 1, "station": "ЗИЛ", "distance_to_address_km": 0.58 },
-      { "sequence": 2, "station": "Менделеевская", "distance_to_address_km": 0.39 }
-    ],
-    "cargo_details": "До 5 кг. коробка с карточками"
+    "order_id": "NP143251464",
+    "price": 672,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.27 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.19 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-30",
-    "day_of_week": "Понедельник",
-    "price": 2341,
-    "order_number": "178509772",
-    "transport": "car",
-    "arrival_time": "11:42 - 12:27",
-    "addresses": [
-      { "sequence": 1, "station": "Дубровка", "distance_to_address_km": 0.24 },
-      { "sequence": 2, "station": "жд.пл. Снегири", "distance_to_address_km": 0.48 }
-    ],
-    "cargo_details": "До 5 кг. Стройматериалы"
+    "order_id": "NP143245231",
+    "price": 637,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Новоставская (Большая кольцевая, Тройная)",
+        "address_distance": "0.2 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-29",
-    "day_of_week": "Воскресенье",
-    "price": 601,
-    "order_number": "178408993",
-    "transport": "walk",
-    "arrival_time": "15:44 - 18:30",
-    "addresses": [
-      { "sequence": 1, "station": "Крестьянская Застава", "distance_to_address_km": 0.55 },
-      { "sequence": 2, "station": "Нагатинская", "distance_to_address_km": 1.25 }
-    ],
-    "cargo_details": "1 кг. Подарок"
+    "order_id": "NP143241883",
+    "price": 721,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.91 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Новоставская (Большая кольцевая, Тройная)",
+        "address_distance": "1.26 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-29",
-    "day_of_week": "Воскресенье",
-    "price": 525,
-    "order_number": "178382169",
-    "transport": "walk",
-    "arrival_time": "14:02 - 16:10",
-    "addresses": [
-      { "sequence": 1, "station": "жд.пл. Тульская", "distance_to_address_km": 1.42 },
-      { "sequence": 2, "station": "Пролетарская", "distance_to_address_km": 0.48 }
-    ],
-    "cargo_details": "1 кг. Подарок"
+    "order_id": "NP142755740",
+    "price": 991,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Печатники",
+        "address_distance": "1.34 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-29",
-    "day_of_week": "Воскресенье",
-    "price": 365,
-    "order_number": "178293934",
-    "transport": "walk",
-    "arrival_time": "08:20 - 10:28",
-    "addresses": [
-      { "sequence": 1, "station": "жд.пл. Тульская", "distance_to_address_km": 1.42 },
-      { "sequence": 2, "station": "Шаболовская", "distance_to_address_km": 1.45 }
-    ],
-    "cargo_details": "1 кг. Подарок"
+    "order_id": "NP142813217",
+    "price": 827,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "СРОЧНО! Продукты. Позвонить сразу как заберете заказ в магазине."
+      },
+      {
+        "station": "Москворечье",
+        "address_distance": "0.83 км",
+        "cargo_type": "СРОЧНО! Продукты. Позвонить сразу как заберете заказ в магазине."
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
-    "day_of_week": "Четверг",
+    "order_id": "NP142800357",
+    "price": 1099,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.29 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Проспект Мира",
+        "address_distance": "0.25 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142759964",
+    "price": 1058,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "Пакет"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "1.47 км",
+        "cargo_type": "Пакет"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142755377",
+    "price": 917,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "ИСКА",
+        "address_distance": "1.44 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142693411",
     "price": 180,
-    "order_number": "177934863",
-    "transport": "walk",
-    "arrival_time": "16:30 - 17:00",
-    "addresses": [
-      { "sequence": 1, "station": "Коломенская", "distance_to_address_km": 0.61 },
-      { "sequence": 2, "station": "Коломенская", "distance_to_address_km": 0.52 }
-    ],
-    "cargo_details": "7 кг. Детские товары"
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.4 км",
+        "cargo_type": "Почтовое отправление"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.39 км",
+        "cargo_type": "Почтовое отправление"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
-    "day_of_week": "Четверг",
-    "price": 474,
-    "order_number": "177923315",
-    "transport": "walk",
-    "arrival_time": "14:38 - 15:30",
-    "addresses": [
-      { "sequence": 1, "station": "Площадь Ильича", "distance_to_address_km": 0.31 },
-      { "sequence": 2, "station": "Нагатинская", "distance_to_address_km": 1.5 }
-    ],
-    "cargo_details": "До 1 кг. Документы"
+    "order_id": "NP142635730",
+    "price": 959,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Краснодарская",
+        "address_distance": "1.08 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Коломенская",
+        "address_distance": "0.89 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
-    "day_of_week": "Четверг",
-    "price": 392,
-    "order_number": "177923146",
-    "transport": "walk",
-    "arrival_time": "14:37 - 15:30",
-    "addresses": [
-      { "sequence": 1, "station": "Площадь Ильича", "distance_to_address_km": 0.31 },
-      { "sequence": 2, "station": "Полянка", "distance_to_address_km": 0.41 }
-    ],
-    "cargo_details": "До 1 кг. Документы"
+    "order_id": "NP142600553",
+    "price": 935,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "Обратный"
+      },
+      {
+        "station": "Рязанский проспект",
+        "address_distance": "1.29 км",
+        "cargo_type": "Обратный"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
-    "day_of_week": "Четверг",
-    "price": 798,
-    "order_number": "177895587",
-    "transport": "car",
-    "arrival_time": "11:56 - 12:41",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.44 },
-      { "sequence": 2, "station": "Серп и Молот", "distance_to_address_km": 1.06 }
-    ],
-    "cargo_details": "До 5 кг. Документы"
+    "order_id": "NP142585760",
+    "price": 808,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.07 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Волгоградский проспект",
+        "address_distance": "1.28 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-24",
-    "day_of_week": "Вторник",
-    "price": 3031,
-    "order_number": "177697160",
-    "transport": "car",
-    "arrival_time": "17:15 - 19:00",
-    "addresses": [
-      { "sequence": 1, "station": "ЗИЛ", "distance_to_address_km": 0.46 },
-      { "sequence": 2, "station": "жд.пл. Дубна", "distance_to_address_km": 1.38 }
-    ],
-    "cargo_details": "До 5 кг. Документы"
+    "order_id": "NP142616440",
+    "price": 996,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Площадь Гагарина",
+        "address_distance": "0.87 км",
+        "cargo_type": "Подарок"
+      },
+      {
+        "station": "Таганская",
+        "address_distance": "1.45 км",
+        "cargo_type": "Подарок"
+      }
+    ]
   },
   {
-    "date": "2026-11-24",
-    "day_of_week": "Вторник",
-    "price": 863,
-    "order_number": "177675535",
-    "transport": "walk_car",
-    "arrival_time": "14:39 - 15:24",
-    "addresses": [
-      { "sequence": 1, "station": "Свиблово", "distance_to_address_km": 0.85 },
-      { "sequence": 2, "station": "Окская", "distance_to_address_km": 0.77 }
-    ],
-    "cargo_details": "До 5 кг. пластиковая посуда"
+    "order_id": "NP142597480",
+    "price": 577,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.18 км",
+        "cargo_type": "Канцелярия"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.24 км",
+        "cargo_type": "Канцелярия"
+      }
+    ]
   },
   {
-    "date": "2026-11-24",
-    "day_of_week": "Вторник",
-    "price": 558,
-    "order_number": "177641599",
-    "transport": "walk",
-    "arrival_time": "11:26 - 12:44",
-    "addresses": [
-      { "sequence": 1, "station": "ЗИЛ", "distance_to_address_km": 1.5 },
-      { "sequence": 2, "station": "Медведково", "distance_to_address_km": 2.24 }
-    ],
-    "cargo_details": "До 1 кг. Заказ ИМ Спортмастер"
+    "order_id": "NP142597987",
+    "price": 697,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Нагорная",
+        "address_distance": "4.25 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-24",
-    "day_of_week": "Вторник",
-    "price": 280,
-    "order_number": "177642270",
-    "transport": "walk",
-    "arrival_time": "11:31 - 12:48",
-    "addresses": [
-      { "sequence": 1, "station": "ЗИЛ", "distance_to_address_km": 1.5 },
-      { "sequence": 2, "station": "Академическая", "distance_to_address_km": 1.08 }
-    ],
-    "cargo_details": "1 кг. Заказ ИМ Спортмастер"
+    "order_id": "NP142464385",
+    "price": 1486,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "Подарок"
+      },
+      {
+        "station": "Стрешнево",
+        "address_distance": "1.02 км",
+        "cargo_type": "Подарок"
+      },
+      {
+        "station": "Дегунино",
+        "address_distance": "3.15 км",
+        "cargo_type": "Подарок"
+      }
+    ]
   },
   {
-    "date": "2026-11-24",
-    "day_of_week": "Вторник",
-    "price": 368,
-    "order_number": "177651845",
-    "transport": "walk",
-    "arrival_time": "11:43 - 13:01",
-    "addresses": [
-      { "sequence": 1, "station": "ЗИЛ", "distance_to_address_km": 1.5 },
-      { "sequence": 2, "station": "Профсоюзная", "distance_to_address_km": 0.79 }
-    ],
-    "cargo_details": "3 кг. Заказ ИМ Спортмастер"
+    "order_id": "NP142463207",
+    "price": 836,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "билеты"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "0.85 км",
+        "cargo_type": "билеты"
+      }
+    ]
   },
   {
-    "date": "2026-11-20",
-    "day_of_week": "Пятница",
-    "price": 499,
-    "order_number": "177161203",
-    "transport": "walk",
-    "arrival_time": "10:30 - 14:00",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.64 },
-      { "sequence": 2, "station": "Шелепиха", "distance_to_address_km": 2.26 }
-    ],
-    "cargo_details": "До 5 кг. БАДы"
+    "order_id": "NP142465224",
+    "price": 884,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "Обратный (возврат материалов, подпись)"
+      },
+      {
+        "station": "Парк Победы",
+        "address_distance": "1.99 км",
+        "cargo_type": "Обратный (возврат материалов, подпись)"
+      }
+    ]
   },
   {
-    "date": "2026-11-20",
-    "day_of_week": "Пятница",
+    "order_id": "NP142314983",
+    "price": 2090,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.71 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Строгино",
+        "address_distance": "2.46 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.67 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142366384",
+    "price": 289,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Смоленская",
+        "address_distance": "1.32 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Кунцевская",
+        "address_distance": "0.68 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142312721",
+    "price": 726,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.68 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Зюзино",
+        "address_distance": "1.32 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142313367",
+    "price": 757,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Печатники",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142251047",
+    "price": 265,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "1.22 км",
+        "cargo_type": "Подарок"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "0.87 км",
+        "cargo_type": "Подарок"
+      }
+    ]
+  },
+  {
+    "order_id": "NP142165769",
+    "price": 636,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "0.78 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149351534",
+    "price": 1225,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.55 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "1.96 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      },
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.55 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149383950",
     "price": 462,
-    "order_number": "177233733",
-    "transport": "walk",
-    "arrival_time": "12:21 - 13:06",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.32 },
-      { "sequence": 2, "station": "Университет дружбы народов", "distance_to_address_km": 1.68 }
-    ],
-    "cargo_details": "До 1 кг. Специи"
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Печатники",
+        "address_distance": "0.44 км",
+        "cargo_type": "упаковка"
+      },
+      {
+        "station": "Водный стадион",
+        "address_distance": "0.97 км",
+        "cargo_type": "упаковка"
+      }
+    ]
   },
   {
-    "date": "2026-11-19",
-    "day_of_week": "Четверг",
-    "price": 441,
-    "order_number": "177230678",
-    "transport": "walk",
-    "arrival_time": "11:58 - 12:43",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.64 },
-      { "sequence": 2, "station": "Академическая", "distance_to_address_km": 1.22 }
-    ],
-    "cargo_details": "До 1 кг. БАДы"
+    "order_id": "NP149192855",
+    "price": 471,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Марьино, выход 2-4",
+        "address_distance": "0.66 км",
+        "cargo_type": "Материал"
+      },
+      {
+        "station": "Кожуховская",
+        "address_distance": "0.84 км",
+        "cargo_type": "Материал"
+      }
+    ]
   },
   {
-    "date": "2026-11-19",
-    "day_of_week": "Четверг",
-    "price": 446,
-    "order_number": "177107419",
-    "transport": "walk",
-    "arrival_time": "10:00 - 13:15",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.79 },
-      { "sequence": 2, "station": "Нагорная", "distance_to_address_km": 0.71 }
-    ],
-    "cargo_details": "До 1 кг. отпариватель"
+    "order_id": "NP149172002",
+    "price": 697,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Печатники",
+        "address_distance": "0.97 км",
+        "cargo_type": "Обратный вывоз"
+      },
+      {
+        "station": "Марьино, выход 2-4",
+        "address_distance": "0.61 км",
+        "cargo_type": "Обратный вывоз"
+      }
+    ]
   },
   {
-    "date": "2026-11-19",
-    "day_of_week": "Четверг",
-    "price": 409,
-    "order_number": "177125269",
-    "transport": "walk",
-    "arrival_time": "11:25 - 13:30",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.75 },
-      { "sequence": 2, "station": "Нагорная", "distance_to_address_km": 0.45 }
-    ],
-    "cargo_details": "До 1 кг. Документы"
+    "order_id": "NP149108672",
+    "price": 693,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "Обратный вывоз"
+      },
+      {
+        "station": "Дегунино",
+        "address_distance": "0.98 км",
+        "cargo_type": "Обратный вывоз"
+      }
+    ]
   },
   {
-    "date": "2026-11-19",
-    "day_of_week": "Четверг",
-    "price": 512,
-    "order_number": "177123672",
-    "transport": "walk",
-    "arrival_time": "11:12 - 13:30",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.75 },
-      { "sequence": 2, "station": "жд.пл. Ростокино", "distance_to_address_km": 1.57 }
-    ],
-    "cargo_details": "До 1 кг. Документы"
+    "order_id": "NP149113862",
+    "price": 648,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "Подарок"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "2.76 км",
+        "cargo_type": "Подарок"
+      }
+    ]
   },
   {
-    "date": "2026-11-17",
-    "day_of_week": "Вторник",
-    "price": 367,
-    "order_number": "176912559",
-    "transport": "walk",
-    "arrival_time": "10:10 - 10:55",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.63 },
-      { "sequence": 2, "station": "Академическая", "distance_to_address_km": 1.35 }
-    ],
-    "cargo_details": "До 1 кг. наушники"
+    "order_id": "NP149100664",
+    "price": 487,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "большой пакет"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.16 км",
+        "cargo_type": "большой пакет"
+      }
+    ]
   },
   {
-    "date": "2026-11-17",
-    "day_of_week": "Вторник",
-    "price": 412,
-    "order_number": "176937086",
-    "transport": "walk",
-    "arrival_time": "14:00 - 17:15",
-    "addresses": [
-      { "sequence": 1, "station": "Давыдково", "distance_to_address_km": 4.91 },
-      { "sequence": 2, "station": "Славянский бульвар", "distance_to_address_km": 0.66 }
-    ],
-    "cargo_details": "До 1 кг. визитки"
+    "order_id": "NP14911388",
+    "price": 487,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "большой пакет"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.16 км",
+        "cargo_type": "большой пакет"
+      }
+    ]
   },
   {
-    "date": "2026-11-17",
-    "day_of_week": "Вторник",
-    "price": 642,
-    "order_number": "176914969",
-    "transport": "walk",
-    "arrival_time": "10:30 - 12:30",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.63 },
-      { "sequence": 2, "station": "Давыдково", "distance_to_address_km": 6.07 }
-    ],
-    "cargo_details": "До 5 кг. Просьба доставить клиенту образцы (несессер, сумка, гирлянда, антистресс, обвес)"
+    "order_id": "NP148461844",
+    "price": 494,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Новослободская",
+        "address_distance": "0.18 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "Красные ворота",
+        "address_distance": "1.42 км",
+        "cargo_type": "документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-17",
-    "day_of_week": "Вторник",
+    "order_id": "NP148405524",
+    "price": 864,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "2.19 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP148403326",
+    "price": 684,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Щелковская",
+        "address_distance": "1.92 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP148421900",
+    "price": 678,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Парковая",
+        "address_distance": "0.38 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Арбатская",
+        "address_distance": "0.6 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP148392726",
+    "price": 419,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "0.34 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP148057259",
+    "price": 606,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Щелковская",
+        "address_distance": "1.92 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP148058625",
+    "price": 567,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Улица 1905 года",
+        "address_distance": "2.09 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147829813",
+    "price": 860,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Кожуховская",
+        "address_distance": "0.51 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "1.87 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Кожуховская",
+        "address_distance": "0.52 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147844622",
+    "price": 660,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Дубровка",
+        "address_distance": "0.91 км",
+        "cargo_type": "Орт.техника"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "0.52 км",
+        "cargo_type": "Орт.техника"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147844011",
+    "price": 621,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Дубровка",
+        "address_distance": "0.5 км",
+        "cargo_type": "3 сумки холод.пакет, номер пакета 202"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.1 км",
+        "cargo_type": "3 сумки холод.пакет, номер пакета 202"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147812877",
+    "price": 257,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.97 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.86 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147697227",
+    "price": 450,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.82 км",
+        "cargo_type": "кофе"
+      },
+      {
+        "station": "Серпуховская",
+        "address_distance": "0.96 км",
+        "cargo_type": "кофе"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147682858",
+    "price": 521,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.23 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Щелковская",
+        "address_distance": "1.92 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147693774",
+    "price": 729,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "1.88 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147690865",
+    "price": 665,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "15 кг. пакет и коробка"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "15 кг. пакет и коробка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146968107",
+    "price": 382,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "5 кг. СТРОЙ.СОБЫТИЕ, ЗАБРАТЬ С 1 ЭТАЖА НА ДРУГИЕ АДРЕСА НЕ НАСТРОЕН - ИСПОЛЬЗУЕТСЯ КОРОБКА В КОЛИЧЕСТВЕ 1"
+      },
+      {
+        "station": "Стахановская",
+        "address_distance": "1.41 км",
+        "cargo_type": "5 кг. СТРОЙ.СОБЫТИЕ, ЗАБРАТЬ С 1 ЭТАЖА НА ДРУГИЕ АДРЕСА НЕ НАСТРОЕН - ИСПОЛЬЗУЕТСЯ КОРОБКА В КОЛИЧЕСТВЕ 1"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152575756",
     "price": 718,
-    "order_number": "176912688",
-    "transport": "walk",
-    "arrival_time": "10:11 - 10:56",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.63 },
-      { "sequence": 2, "station": "Солнечная", "distance_to_address_km": 0.81 }
-    ],
-    "cargo_details": "До 1 кг. Наушники"
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "мед. изделия"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "0.5 км",
+        "cargo_type": "мед. изделия"
+      }
+    ]
   },
   {
-    "date": "2026-11-12",
-    "day_of_week": "Четверг",
-    "price": 224,
-    "order_number": "176392051",
-    "transport": "walk",
-    "arrival_time": "19:30 - 20:00",
-    "addresses": [
-      { "sequence": 1, "station": "Арбатская", "distance_to_address_km": 0.54 },
-      { "sequence": 2, "station": "Баррикадная", "distance_to_address_km": 1.1 }
-    ],
-    "cargo_details": "До 1 кг. Детские товары"
+    "order_id": "NP152570220",
+    "price": 660,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Улица 1905 года",
+        "address_distance": "1.1 км",
+        "cargo_type": "Документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-12",
-    "day_of_week": "Четверг",
-    "price": 282,
-    "order_number": "176397661",
-    "transport": "walk",
-    "arrival_time": "17:00 - 19:35",
-    "addresses": [
-      { "sequence": 1, "station": "Арбатская", "distance_to_address_km": 0.54 },
-      { "sequence": 2, "station": "Новокузнецкая", "distance_to_address_km": 0.49 }
-    ],
-    "cargo_details": "6 кг. Детские товары"
+    "order_id": "NP152582361",
+    "price": 355,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.71 км",
+        "cargo_type": "документы"
+      }
+    ]
   },
   {
-    "date": "2026-11-12",
-    "day_of_week": "Четверг",
+    "order_id": "NP152360879",
+    "price": 782,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Китай-город",
+        "address_distance": "2.07 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.33 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152359565",
+    "price": 736,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.21 км",
+        "cargo_type": "ДЕРЖАТЕЛИ ДЛЯ ЧИПОВ"
+      },
+      {
+        "station": "Савеловская",
+        "address_distance": "0.5 км",
+        "cargo_type": "ДЕРЖАТЕЛИ ДЛЯ ЧИПОВ"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152358535",
+    "price": 701,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Аминьевская",
+        "address_distance": "2.49 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152349498",
+    "price": 716,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Раскладка"
+      },
+      {
+        "station": "Минская",
+        "address_distance": "1.5 км",
+        "cargo_type": "Раскладка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152248298",
+    "price": 254,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Краснодарская",
+        "address_distance": "0.72 км",
+        "cargo_type": "пакет с пальто"
+      },
+      {
+        "station": "Кожуховская",
+        "address_distance": "0.48 км",
+        "cargo_type": "пакет с пальто"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152193408",
+    "price": 554,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.2 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "1.44 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152198890",
+    "price": 662,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Парк Победы",
+        "address_distance": "1.83 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "Преображенская площадь",
+        "address_distance": "1.58 км",
+        "cargo_type": "документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152035295",
+    "price": 578,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "Фото на документы (2 шт)"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "3.02 км",
+        "cargo_type": "Фото на документы (2 шт)"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152041058",
+    "price": 566,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "Альбом проектной документации"
+      },
+      {
+        "station": "Парк Победы",
+        "address_distance": "1.46 км",
+        "cargo_type": "Альбом проектной документации"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151966675",
+    "price": 455,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.73 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "ИСКА",
+        "address_distance": "0.93 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151926944",
+    "price": 654,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.73 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Кожуховская",
+        "address_distance": "1.28 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "0.4 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151962956",
+    "price": 565,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Севастопольский вал",
+        "address_distance": "1.28 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "1.1 км",
+        "cargo_type": "документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152006499",
+    "price": 517,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Кожуховская",
+        "address_distance": "1.07 км",
+        "cargo_type": "Коробка"
+      },
+      {
+        "station": "Пражская",
+        "address_distance": "0.82 км",
+        "cargo_type": "Коробка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151906154",
+    "price": 662,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Университет дружбы народов",
+        "address_distance": "1.3 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151928535",
+    "price": 563,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.43 км",
+        "cargo_type": "5 кг. Обувь, материалы"
+      },
+      {
+        "station": "Беляево",
+        "address_distance": "0.89 км",
+        "cargo_type": "5 кг. Обувь, материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151709767",
+    "price": 634,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "1 кг. образец в поролон.техно"
+      },
+      {
+        "station": "Севастопольский вал",
+        "address_distance": "1.37 км",
+        "cargo_type": "1 кг. образец в поролон.техно"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151296720",
+    "price": 839,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.24 км",
+        "cargo_type": "5 кг. Медикаменты"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "4.78 км",
+        "cargo_type": "5 кг. Медикаменты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151290002",
+    "price": 308,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ИСКА",
+        "address_distance": "0.69 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      },
+      {
+        "station": "Петровский парк",
+        "address_distance": "1.3 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151525547",
+    "price": 840,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Марьино",
+        "address_distance": "2.19 км",
+        "cargo_type": "5 кг. цветы"
+      },
+      {
+        "station": "ИСКА",
+        "address_distance": "0.7 км",
+        "cargo_type": "5 кг. цветы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151869654",
+    "price": 731,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "2.19 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151719183",
+    "price": 751,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.78 км",
+        "cargo_type": "1 кг. ** - наклейки"
+      },
+      {
+        "station": "Академическая",
+        "address_distance": "2.57 км",
+        "cargo_type": "1 кг. ** - наклейки"
+      }
+    ]
+  },
+  {
+    "order_id": "NP151178092",
+    "price": 374,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Мичуринский проспект",
+        "address_distance": "0.51 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP147690865",
+    "price": 665,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "15 кг. пакет и коробка"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "15 кг. пакет и коробка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146968107",
+    "price": 382,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "5 кг. СТРОЙ.СОБЫТИЕ, ЗАБРАТЬ С 1 ЭТАЖА НА ДРУГИЕ АДРЕСА НЕ НАСТРОЕН - ИСПОЛЬЗУЕТСЯ КОРОБКА В КОЛИЧЕСТВЕ 1"
+      },
+      {
+        "station": "Стахановская",
+        "address_distance": "1.41 км",
+        "cargo_type": "5 кг. СТРОЙ.СОБЫТИЕ, ЗАБРАТЬ С 1 ЭТАЖА НА ДРУГИЕ АДРЕСА НЕ НАСТРОЕН - ИСПОЛЬЗУЕТСЯ КОРОБКА В КОЛИЧЕСТВЕ 1"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146999366",
+    "price": 390,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Севастопольский вал",
+        "address_distance": "2.23 км",
+        "cargo_type": "1 кг. образцы ткани"
+      },
+      {
+        "station": "Таганская",
+        "address_distance": "0.82 км",
+        "cargo_type": "1 кг. образцы ткани"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146987886",
+    "price": 410,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "1 кг. Диск, 30x20x1, 1 шт, вес всего 0.2 кг."
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "0.5 км",
+        "cargo_type": "1 кг. Диск, 30x20x1, 1 шт, вес всего 0.2 кг."
+      }
+    ]
+  },
+  {
+    "order_id": "NP146853212",
+    "price": 428,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.76 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "0.44 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146870407",
+    "price": 443,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Водный стадион",
+        "address_distance": "3.92 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146856947",
+    "price": 433,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.76 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      },
+      {
+        "station": "Юго-Западная",
+        "address_distance": "0.92 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146852769",
+    "price": 332,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.51 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "Текстильщики",
+        "address_distance": "1.1 км",
+        "cargo_type": "документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146726079",
+    "price": 585,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Минская",
+        "address_distance": "1.1 км",
+        "cargo_type": "5 кг. кровля"
+      },
+      {
+        "station": "Верхние Котлы",
+        "address_distance": "0.74 км",
+        "cargo_type": "5 кг. кровля"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146704881",
+    "price": 390,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.91 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Академическая",
+        "address_distance": "1.5 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146701525",
+    "price": 478,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "документы"
+      },
+      {
+        "station": "Профсоюзная",
+        "address_distance": "0.44 км",
+        "cargo_type": "документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146703190",
+    "price": 509,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.34 км",
+        "cargo_type": "Запчасти"
+      },
+      {
+        "station": "Прокшино",
+        "address_distance": "0.33 км",
+        "cargo_type": "Запчасти"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146702973",
+    "price": 433,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.91 км",
+        "cargo_type": "1 кг. Документы"
+      },
+      {
+        "station": "Севастопольский проспект",
+        "address_distance": "0.82 км",
+        "cargo_type": "1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146566168",
+    "price": 348,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.07 км",
+        "cargo_type": "1 кг. сувенир"
+      },
+      {
+        "station": "Народное ополчение",
+        "address_distance": "4.06 км",
+        "cargo_type": "1 кг. сувенир"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146568280",
+    "price": 843,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.67 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Сокол",
+        "address_distance": "2.44 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146568837",
+    "price": 367,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.91 км",
+        "cargo_type": "1 кг. Документы"
+      },
+      {
+        "station": "Севастопольский проспект",
+        "address_distance": "0.82 км",
+        "cargo_type": "1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP146574754",
+    "price": 457,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "2.19 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143443758",
+    "price": 773,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.42 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      },
+      {
+        "station": "Кузьминки",
+        "address_distance": "1.37 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.42 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143463375",
+    "price": 889,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Окская",
+        "address_distance": "1.9 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143443443",
+    "price": 996,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.08 км",
+        "cargo_type": "5 кг. подарок"
+      },
+      {
+        "station": "Кузьминки",
+        "address_distance": "1.2 км",
+        "cargo_type": "5 кг. подарок"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143246294",
+    "price": 811,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Рижская",
+        "address_distance": "1.55 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143249494",
+    "price": 784,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.51 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Проспект Мира",
+        "address_distance": "0.36 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143306952",
+    "price": 515,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.21 км",
+        "cargo_type": "5 кг. 3 подарочных пакета"
+      },
+      {
+        "station": "Китай-город",
+        "address_distance": "0.72 км",
+        "cargo_type": "5 кг. 3 подарочных пакета"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143298244",
+    "price": 180,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.23 км",
+        "cargo_type": "Почтовое отправление"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.21 км",
+        "cargo_type": "Почтовое отправление"
+      }
+    ]
+  },
+  {
+    "order_id": "NP143251464",
+    "price": 672,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.27 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.19 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156358246",
+    "price": 294,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Угрешская",
+        "address_distance": "0.43 км",
+        "cargo_type": "1 кг. работа"
+      },
+      {
+        "station": "Прокшино",
+        "address_distance": "0.45 км",
+        "cargo_type": "1 кг. работа"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156312497",
+    "price": 442,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Печатники",
+        "address_distance": "1.34 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156336440",
+    "price": 410,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Краснопресненская",
+        "address_distance": "0.68 км",
+        "cargo_type": "1 кг. Дубликаты"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "1.02 км",
+        "cargo_type": "1 кг. Дубликаты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156316443",
+    "price": 341,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Баррикадная",
+        "address_distance": "0.99 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156318689",
+    "price": 281,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "1 кг. документы"
+      },
+      {
+        "station": "Марьино, выход 1",
+        "address_distance": "0.51 км",
+        "cargo_type": "1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156319658",
+    "price": 210,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "5 кг. полиграфия"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "0.37 км",
+        "cargo_type": "5 кг. полиграфия"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156219153",
+    "price": 677,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "5 кг. пакет с образцами"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "0.76 км",
+        "cargo_type": "5 кг. пакет с образцами"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "5 кг. пакет с образцами"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156220778",
+    "price": 642,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.4 км",
+        "cargo_type": "1 кг. косметика"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "0.84 км",
+        "cargo_type": "1 кг. косметика"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.35 км",
+        "cargo_type": "1 кг. косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156221804",
+    "price": 611,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Пионерская",
+        "address_distance": "2.52 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156221070",
+    "price": 364,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.4 км",
+        "cargo_type": "1 кг. косметика"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.32 км",
+        "cargo_type": "1 кг. косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156095426",
+    "price": 171,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.82 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "0.72 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156004100",
+    "price": 394,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Рязанская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы передать лично в руки"
+      },
+      {
+        "station": "Таганская",
+        "address_distance": "0.6 км",
+        "cargo_type": "Документы передать лично в руки"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155989424",
+    "price": 392,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Дорге",
+        "address_distance": "0.63 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155994918",
+    "price": 444,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "1 кг. Косметика"
+      },
+      {
+        "station": "Рязанская",
+        "address_distance": "0.88 км",
+        "cargo_type": "1 кг. Косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155474298",
+    "price": 951,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Коломенская",
+        "address_distance": "3.25 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      },
+      {
+        "station": "Красные ворота",
+        "address_distance": "4.71 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155303949",
+    "price": 951,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Технопарк",
+        "address_distance": "1.03 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      },
+      {
+        "station": "Красные ворота",
+        "address_distance": "4.71 км",
+        "cargo_type": "1 кг. Посылка от Ozon"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155346843",
+    "price": 624,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "1 кг. букинисты"
+      },
+      {
+        "station": "Преображенская площадь",
+        "address_distance": "1.15 км",
+        "cargo_type": "1 кг. букинисты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155348184",
+    "price": 701,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "1 кг. Документы"
+      },
+      {
+        "station": "Преображенская площадь",
+        "address_distance": "2 км",
+        "cargo_type": "1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155345604",
+    "price": 426,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Таганская",
+        "address_distance": "0.64 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155275114",
+    "price": 576,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "1 кг. тек. в руке! Описание груза: 10x10x25 см - 1 шт. Вес - 0.1 кг. Объемный вес - 0.5 кг. Тип груза: Гр."
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "1.02 км",
+        "cargo_type": "1 кг. тек. в руке! Описание груза: 10x10x25 см - 1 шт. Вес - 0.1 кг. Объемный вес - 0.5 кг. Тип груза: Гр."
+      }
+    ]
+  },
+  {
+    "order_id": "NP155344654",
+    "price": 539,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "1 кг. Документы"
+      },
+      {
+        "station": "Александровский сад",
+        "address_distance": "0.92 км",
+        "cargo_type": "1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155217126",
+    "price": 639,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Царицыно",
+        "address_distance": "2.04 км",
+        "cargo_type": "1 кг. документы"
+      },
+      {
+        "station": "Мичуринский проспект",
+        "address_distance": "0.51 км",
+        "cargo_type": "1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155216278",
+    "price": 562,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Тульская",
+        "address_distance": "1.52 км",
+        "cargo_type": "1 кг. Образцы коробочек"
+      },
+      {
+        "station": "Ленинский проспект",
+        "address_distance": "0.99 км",
+        "cargo_type": "1 кг. Образцы коробочек"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155178748",
+    "price": 537,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "1 кг. Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "3.05 км",
+        "cargo_type": "1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157873431",
+    "price": 307,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "1 кг. Косметика"
+      },
+      {
+        "station": "Свиблово",
+        "address_distance": "0.8 км",
+        "cargo_type": "1 кг. Косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157686554",
+    "price": 276,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 5 кг. образцы"
+      },
+      {
+        "station": "Дубровская",
+        "address_distance": "0.89 км",
+        "cargo_type": "до 5 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157866566",
+    "price": 337,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.07 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157866402",
+    "price": 387,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 10 кг. Вырубной штамп"
+      },
+      {
+        "station": "Хорошево",
+        "address_distance": "0.98 км",
+        "cargo_type": "до 10 кг. Вырубной штамп"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157622320",
+    "price": 576,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.78 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Отрадное",
+        "address_distance": "0.87 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.7 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157623477",
+    "price": 456,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.78 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Динамо",
+        "address_distance": "0.98 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157622232",
+    "price": 192,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.78 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Новокузнецкая",
+        "address_distance": "0.38 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157627721",
+    "price": 307,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.22 км",
+        "cargo_type": "3 кг. Пакет с документами при себе ОРИГИНАЛ паспорта"
+      },
+      {
+        "station": "Отрадное",
+        "address_distance": "0.97 км",
+        "cargo_type": "3 кг. Пакет с документами при себе ОРИГИНАЛ паспорта"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157552448",
+    "price": 413,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.64 км",
+        "cargo_type": "до 1 кг. БАДы"
+      },
+      {
+        "station": "Сати",
+        "address_distance": "1.05 км",
+        "cargo_type": "до 1 кг. БАДы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157593735",
+    "price": 433,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. Стоматологические материалы"
+      },
+      {
+        "station": "Очаково",
+        "address_distance": "3.02 км",
+        "cargo_type": "до 1 кг. Стоматологические материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157545102",
+    "price": 454,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.21 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.36 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157559117",
+    "price": 310,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.2 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Водный стадион",
+        "address_distance": "0.87 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157543156",
+    "price": 308,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.46 км",
+        "cargo_type": "до 5 кг. Отчеты"
+      },
+      {
+        "station": "Улица Академика Янгеля",
+        "address_distance": "0.8 км",
+        "cargo_type": "до 5 кг. Отчеты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157550734",
+    "price": 327,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Академическая",
+        "address_distance": "0.2 км",
+        "cargo_type": "до 5 кг. продукты в больницу"
+      },
+      {
+        "station": "Кахановская",
+        "address_distance": "1.15 км",
+        "cargo_type": "до 5 кг. продукты в больницу"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157502965",
+    "price": 296,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.7 км",
+        "cargo_type": "до 1 кг. КСЗ №9 (ТЦ-21)"
+      },
+      {
+        "station": "Зюзино",
+        "address_distance": "1.27 км",
+        "cargo_type": "до 1 кг. КСЗ №9 (ТЦ-21)"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156759872",
+    "price": 330,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "Документы"
+      },
+      {
+        "station": "Текстильщики",
+        "address_distance": "0.5 км",
+        "cargo_type": "Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156749027",
+    "price": 431,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 5 кг. фурнитура"
+      },
+      {
+        "station": "Тушинская",
+        "address_distance": "1.86 км",
+        "cargo_type": "до 5 кг. фурнитура"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156739841",
+    "price": 822,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Медведково",
+        "address_distance": "5.2 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156658305",
+    "price": 806,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "1.2 км",
+        "cargo_type": "до 1 кг. книги"
+      },
+      {
+        "station": "Физтех",
+        "address_distance": "2.8 км",
+        "cargo_type": "до 1 кг. книги"
+      }
+    ]
+  },
+  {
+    "order_id": "NP156358112",
     "price": 261,
-    "order_number": "176398121",
-    "transport": "walk",
-    "arrival_time": "17:03 - 19:35",
-    "addresses": [
-      { "sequence": 1, "station": "Арбатская", "distance_to_address_km": 0.54 },
-      { "sequence": 2, "station": "Парк культуры", "distance_to_address_km": 0.54 }
-    ],
-    "cargo_details": "5 кг. Детские товары"
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Угрешская",
+        "address_distance": "0.43 км",
+        "cargo_type": "до 1 кг. работа"
+      },
+      {
+        "station": "Проспект Вернадского",
+        "address_distance": "0.45 км",
+        "cargo_type": "до 1 кг. работа"
+      }
+    ]
   },
   {
-    "date": "2026-11-12",
-    "day_of_week": "Четверг",
-    "price": 473,
-    "order_number": "176371017",
-    "transport": "walk",
-    "arrival_time": "13:24 - 14:09",
-    "addresses": [
-      { "sequence": 1, "station": "Автозаводская", "distance_to_address_km": 0.63 },
-      { "sequence": 2, "station": "Октябрьское поле", "distance_to_address_km": 1.77 }
-    ],
-    "cargo_details": "До 1 кг. косметика"
+    "order_id": "NP156358246",
+    "price": 294,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Угрешская",
+        "address_distance": "0.43 км",
+        "cargo_type": "до 1 кг. стоматологические материалы"
+      },
+      {
+        "station": "Маяковская",
+        "address_distance": "0.2 км",
+        "cargo_type": "до 1 кг. стоматологические материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150901912",
+    "price": 322,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Зюзино",
+        "address_distance": "1.1 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Китай-город",
+        "address_distance": "0.5 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150844245",
+    "price": 445,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. документы из одного окна"
+      },
+      {
+        "station": "Нахимовский проспект",
+        "address_distance": "0.73 км",
+        "cargo_type": "до 1 кг. документы из одного окна"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150843419",
+    "price": 452,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Зюзино",
+        "address_distance": "1.32 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150841444",
+    "price": 596,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Медведково",
+        "address_distance": "2.15 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150846492",
+    "price": 409,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Октябрьское поле",
+        "address_distance": "0.72 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150687849",
+    "price": 403,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.56 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Москва Сити",
+        "address_distance": "0.38 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150690749",
+    "price": 423,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "3.3 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150714452",
+    "price": 372,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Щукинская",
+        "address_distance": "2.98 км",
+        "cargo_type": "до 5 кг. фурнитура"
+      },
+      {
+        "station": "Авиамоторная",
+        "address_distance": "1.09 км",
+        "cargo_type": "до 5 кг. фурнитура"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150687845",
+    "price": 549,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Электрозаводская (большая кольцевая)",
+        "address_distance": "1.19 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150678089",
+    "price": 892,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Щукинская",
+        "address_distance": "3.26 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP150694206",
+    "price": 315,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. карты+вклады в мено"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "0.38 км",
+        "cargo_type": "до 1 кг. карты+вклады в мено"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149941450",
+    "price": 589,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. почки, Посылка большого размера"
+      },
+      {
+        "station": "Кожуховская",
+        "address_distance": "1.22 км",
+        "cargo_type": "до 1 кг. почки, Посылка большого размера"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149923680",
+    "price": 660,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Ленинский проспект",
+        "address_distance": "0.93 км",
+        "cargo_type": "до 5 кг. Бумага + заказ для Перова, Посылка большого размера"
+      },
+      {
+        "station": "Печатники",
+        "address_distance": "1.89 км",
+        "cargo_type": "до 5 кг. Бумага + заказ для Перова, Посылка большого размера"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149944344",
+    "price": 451,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. Акты и счеты"
+      },
+      {
+        "station": "Шаболовская",
+        "address_distance": "0.9 км",
+        "cargo_type": "до 1 кг. Акты и счеты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149938698",
+    "price": 539,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. стоматологическую работу"
+      },
+      {
+        "station": "Ленинский проспект",
+        "address_distance": "0.87 км",
+        "cargo_type": "до 1 кг. стоматологическую работу"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149748829",
+    "price": 978,
+    "stops_count": 4,
+    "stops": [
+      {
+        "station": "Площадь Ильича",
+        "address_distance": "0.88 км",
+        "cargo_type": "до 5 кг. продукты"
+      },
+      {
+        "station": "Севастопольский проспект",
+        "address_distance": "0.98 км",
+        "cargo_type": "до 5 кг. продукты"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.97 км",
+        "cargo_type": "до 5 кг. продукты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149776349",
+    "price": 618,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Севастопольский проспект",
+        "address_distance": "1.25 км",
+        "cargo_type": "до 15 кг. Сумки с халатами, Посылка большого размера"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.4 км",
+        "cargo_type": "до 15 кг. Сумки с халатами, Посылка большого размера"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149718195",
+    "price": 497,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.84 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Локомотив",
+        "address_distance": "1.08 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149724324",
+    "price": 392,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Сокол",
+        "address_distance": "0.85 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149718379",
+    "price": 786,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. подарки поварочных пакетах"
+      },
+      {
+        "station": "Тушинская",
+        "address_distance": "0.48 км",
+        "cargo_type": "до 1 кг. подарки поварочных пакетах"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149574350",
+    "price": 534,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.67 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "3.13 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149578209",
+    "price": 521,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. Забрать документы для ИП"
+      },
+      {
+        "station": "Строгино",
+        "address_distance": "0.83 км",
+        "cargo_type": "до 1 кг. Забрать документы для ИП"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149571092",
+    "price": 537,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "1.28 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149586735",
+    "price": 404,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Севастопольский проспект",
+        "address_distance": "0.95 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP149351534",
+    "price": 1225,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.55 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      },
+      {
+        "station": "Бибирево",
+        "address_distance": "1.96 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      },
+      {
+        "station": "ЗИЛ",
+        "address_distance": "1.55 км",
+        "cargo_type": "Заказ ИМ Спортмастер"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155162278",
+    "price": 562,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Тульская",
+        "address_distance": "1.52 км",
+        "cargo_type": "до 1 кг. Образцы коробочек"
+      },
+      {
+        "station": "Ленинский проспект",
+        "address_distance": "0.99 км",
+        "cargo_type": "до 1 кг. Образцы коробочек"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155178748",
+    "price": 537,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "3.05 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP155173686",
+    "price": 550,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Стахановская",
+        "address_distance": "2.11 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154915798",
+    "price": 1005,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 5 кг. Одежда"
+      },
+      {
+        "station": "Калитники",
+        "address_distance": "0.68 км",
+        "cargo_type": "до 5 кг. Одежда"
+      },
+      {
+        "station": "Академическая",
+        "address_distance": "0.77 км",
+        "cargo_type": "до 5 кг. Одежда"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154911612",
+    "price": 848,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 5 кг. образцы одноразовой бумажной посуды"
+      },
+      {
+        "station": "Очаково",
+        "address_distance": "2.12 км",
+        "cargo_type": "до 5 кг. образцы одноразовой бумажной посуды"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154920202",
+    "price": 354,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Кутузовская",
+        "address_distance": "0.56 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154919700",
+    "price": 514,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. клей"
+      },
+      {
+        "station": "Калитники",
+        "address_distance": "0.72 км",
+        "cargo_type": "до 1 кг. клей"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154851401",
+    "price": 413,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Алексеевская",
+        "address_distance": "0.95 км",
+        "cargo_type": "до 5 кг. картина 60*80"
+      },
+      {
+        "station": "Академическая",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 5 кг. картина 60*80"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154829975",
+    "price": 410,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Динамо",
+        "address_distance": "1.07 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Останкино",
+        "address_distance": "0.59 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154783902",
+    "price": 415,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Арбатская",
+        "address_distance": "0.52 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154792376",
+    "price": 381,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.4 км",
+        "cargo_type": "до 1 кг. косметика"
+      },
+      {
+        "station": "Динамо",
+        "address_distance": "0.96 км",
+        "cargo_type": "до 1 кг. косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154792061",
+    "price": 563,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Народное ополчение",
+        "address_distance": "2.72 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154794282",
+    "price": 438,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Проспект Вернадского",
+        "address_distance": "0.87 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154784106",
+    "price": 567,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Беляево",
+        "address_distance": "0.96 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154219368",
+    "price": 561,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Белокаменная",
+        "address_distance": "1.78 км",
+        "cargo_type": "до 1 кг. чай"
+      },
+      {
+        "station": "Крымская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. чай"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154184773",
+    "price": 481,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "3.13 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154199052",
+    "price": 627,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. образец футболки для пересылки легких"
+      },
+      {
+        "station": "Белокаменная",
+        "address_distance": "2.39 км",
+        "cargo_type": "до 1 кг. образец футболки для пересылки легких"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154020727",
+    "price": 824,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.82 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Зорге",
+        "address_distance": "1.23 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.63 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154029018",
+    "price": 499,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "до 1 кг. Пакет"
+      },
+      {
+        "station": "Академическая",
+        "address_distance": "1.34 км",
+        "cargo_type": "до 1 кг. Пакет"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154023224",
+    "price": 482,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. стомат материалы"
+      },
+      {
+        "station": "Генерала Тюленева",
+        "address_distance": "0.8 км",
+        "cargo_type": "до 1 кг. стомат материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154012400",
+    "price": 380,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. Акт сверки (2 экз.)"
+      },
+      {
+        "station": "Тестовская",
+        "address_distance": "0.76 км",
+        "cargo_type": "до 1 кг. Акт сверки (2 экз.)"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154005200",
+    "price": 618,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. образцы одноразовой бумажной посуды"
+      },
+      {
+        "station": "Бесединское",
+        "address_distance": "4.3 км",
+        "cargo_type": "до 1 кг. образцы одноразовой бумажной посуды"
+      }
+    ]
+  },
+  {
+    "order_id": "NP154005662",
+    "price": 510,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.73 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Локомотив",
+        "address_distance": "2.83 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153948702",
+    "price": 492,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 5 кг. образцы Чижик (п 2176) Ильича"
+      },
+      {
+        "station": "Полежаевская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 5 кг. образцы Чижик (п 2176) Ильича"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153871911",
+    "price": 499,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Университет дружбы народов",
+        "address_distance": "1.45 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153873024",
+    "price": 581,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Аминьевская",
+        "address_distance": "2.49 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153874939",
+    "price": 436,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Динамо",
+        "address_distance": "1.02 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153862989",
+    "price": 581,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Калитники",
+        "address_distance": "1.8 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153693980",
+    "price": 392,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Полянка",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153680583",
+    "price": 1496,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.6 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Покровское",
+        "address_distance": "2.72 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153687601",
+    "price": 517,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Марьино, выход 2-4",
+        "address_distance": "0.64 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP153680571",
+    "price": 544,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.67 км",
+        "cargo_type": "до 1 кг. СРОЧНО! Документы"
+      },
+      {
+        "station": "Текстильщики",
+        "address_distance": "0.95 км",
+        "cargo_type": "до 1 кг. СРОЧНО! Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152776798",
+    "price": 678,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 5 кг. Образцы"
+      },
+      {
+        "station": "Кожуховская (большая кольцевая)",
+        "address_distance": "0.7 км",
+        "cargo_type": "до 5 кг. Образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152783017",
+    "price": 893,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. Визитки"
+      },
+      {
+        "station": "Некрасовка",
+        "address_distance": "0.88 км",
+        "cargo_type": "до 1 кг. Визитки"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152760092",
+    "price": 747,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.73 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Зюзино",
+        "address_distance": "1.27 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152575756",
+    "price": 718,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. мед изделия"
+      },
+      {
+        "station": "Славянский бульвар",
+        "address_distance": "0.5 км",
+        "cargo_type": "до 1 кг. мед изделия"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152570220",
+    "price": 660,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Улица 1905 года",
+        "address_distance": "1.1 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP152582361",
+    "price": 355,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "ЗИЛ",
+        "address_distance": "0.71 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159871509",
+    "price": 582,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.64 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Водный стадион",
+        "address_distance": "0.76 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159874651",
+    "price": 361,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Беломорская",
+        "address_distance": "0.93 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159871388",
+    "price": 217,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.27 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Полянка",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159872464",
+    "price": 397,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. ракетка"
+      },
+      {
+        "station": "Бауманская",
+        "address_distance": "0.14 км",
+        "cargo_type": "до 1 кг. ракетка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159866609",
+    "price": 269,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Москва Сити",
+        "address_distance": "0.19 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159872136",
+    "price": 282,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.47 км",
+        "cargo_type": "до 1 кг. Образец коробки (посылка легкая), 30x20x1, 1 шт, вес всего 0.2 кг"
+      },
+      {
+        "station": "Тестовская",
+        "address_distance": "0.71 км",
+        "cargo_type": "до 1 кг. Образец коробки (посылка легкая), 30x20x1, 1 шт, вес всего 0.2 кг"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159785575",
+    "price": 386,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.13 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Кузьминки",
+        "address_distance": "0.92 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159820451",
+    "price": 164,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Текстильщики (Большая кольцевая)",
+        "address_distance": "0.14 км",
+        "cargo_type": "до 5 кг. кондитерские товары"
+      },
+      {
+        "station": "Кузьминки",
+        "address_distance": "0.5 км",
+        "cargo_type": "до 5 кг. кондитерские товары"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159794388",
+    "price": 280,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Баррикадная",
+        "address_distance": "0.37 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159788087",
+    "price": 376,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Кунцевская",
+        "address_distance": "0.98 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159779241",
+    "price": 457,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Шелепиха",
+        "address_distance": "1.26 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159745350",
+    "price": 366,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 5 кг. образцы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 5 кг. образцы"
+      },
+      {
+        "station": "Тестовская",
+        "address_distance": "0.76 км",
+        "cargo_type": "до 5 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159793308",
+    "price": 382,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.35 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159733207",
+    "price": 228,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Кантемировская",
+        "address_distance": "0.45 км",
+        "cargo_type": "до 1 кг. картриджи"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "до 1 кг. картриджи"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159704737",
+    "price": 724,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 5 кг. Документы"
+      },
+      {
+        "station": "Осташковская",
+        "address_distance": "0.95 км",
+        "cargo_type": "до 5 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP159703667",
+    "price": 438,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Полянка",
+        "address_distance": "0.39 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158813105",
+    "price": 479,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "1.07 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "0.67 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158831149",
+    "price": 624,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.82 км",
+        "cargo_type": "до 1 кг. крепежи"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "до 1 кг. крепежи"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158824229",
+    "price": 477,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. образец-счетчик аренды (7 шт)"
+      },
+      {
+        "station": "Белокаменная",
+        "address_distance": "2.37 км",
+        "cargo_type": "до 1 кг. образец-счетчик аренды (7 шт)"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158819642",
+    "price": 467,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.24 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "3.03 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158836217",
+    "price": 567,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.76 км",
+        "cargo_type": "до 10 кг. какао"
+      },
+      {
+        "station": "Красносельская",
+        "address_distance": "0.72 км",
+        "cargo_type": "до 10 кг. какао"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158703368",
+    "price": 962,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.37 км",
+        "cargo_type": "до 1 кг. Стикеры, бейджи, коробочки"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "3.26 км",
+        "cargo_type": "до 1 кг. Стикеры, бейджи, коробочки"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158701197",
+    "price": 294,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.37 км",
+        "cargo_type": "до 1 кг. Сертификаты"
+      },
+      {
+        "station": "ЗИЛ / МЦК Автозаводская",
+        "address_distance": "1.58 км",
+        "cargo_type": "до 1 кг. Сертификаты"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158708558",
+    "price": 337,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.37 км",
+        "cargo_type": "до 1 кг. Каталог-1шт"
+      },
+      {
+        "station": "Профсоюзная",
+        "address_distance": "0.5 км",
+        "cargo_type": "до 1 кг. Каталог-1шт"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158537046",
+    "price": 238,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Дубровка",
+        "address_distance": "0.41 км",
+        "cargo_type": "до 1 кг. школьный букет (КРУПКИЙ ГРУЗ)"
+      },
+      {
+        "station": "Дубровка",
+        "address_distance": "1.07 км",
+        "cargo_type": "до 1 кг. школьный букет (КРУПКИЙ ГРУЗ)"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158550393",
+    "price": 456,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.2 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Текстильщики (Большая кольцевая)",
+        "address_distance": "1.37 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158553122",
+    "price": 364,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Москва Сити",
+        "address_distance": "0.19 км",
+        "cargo_type": "до 10 кг. Документы"
+      },
+      {
+        "station": "Волгоградский проспект",
+        "address_distance": "0.53 км",
+        "cargo_type": "до 10 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158555142",
+    "price": 254,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Деловой центр",
+        "address_distance": "0.14 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Полежаевская",
+        "address_distance": "0.68 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158551824",
+    "price": 198,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Китай-город",
+        "address_distance": "0.52 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158552340",
+    "price": 340,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Аминьевская",
+        "address_distance": "2.49 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158553254",
+    "price": 336,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.75 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "1.05 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158476895",
+    "price": 293,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Менделеевская",
+        "address_distance": "0.3 км",
+        "cargo_type": "до 1 кг. Документы"
+      },
+      {
+        "station": "Технопарк",
+        "address_distance": "1.05 км",
+        "cargo_type": "до 1 кг. Документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158451522",
+    "price": 354,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 15 кг. стоматологические материалы"
+      },
+      {
+        "station": "Менделеевская",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 15 кг. стоматологические материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158452234",
+    "price": 356,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Тульская",
+        "address_distance": "0.89 км",
+        "cargo_type": "до 10 кг. штукатурка"
+      },
+      {
+        "station": "Боровицкая",
+        "address_distance": "0.32 км",
+        "cargo_type": "до 10 кг. штукатурка"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158448546",
+    "price": 353,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.74 км",
+        "cargo_type": "до 1 кг. стомат материалы"
+      },
+      {
+        "station": "Бульвар Рокоссовского",
+        "address_distance": "0.9 км",
+        "cargo_type": "до 1 кг. стомат материалы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158452144",
+    "price": 429,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.46 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Тульская",
+        "address_distance": "1 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158178816",
+    "price": 355,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.58 км",
+        "cargo_type": "до 1 кг. документы"
+      },
+      {
+        "station": "Тушинская",
+        "address_distance": "0.76 км",
+        "cargo_type": "до 1 кг. документы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158179787",
+    "price": 618,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 5 кг. пакет"
+      },
+      {
+        "station": "Солнцево",
+        "address_distance": "0.82 км",
+        "cargo_type": "до 5 кг. пакет"
+      }
+    ]
+  },
+  {
+    "order_id": "NP158179073",
+    "price": 220,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.65 км",
+        "cargo_type": "1х. Описание груза: 10x23x5 см - 1 шт. Вес - 1 кг. Объемный вес - 0.1 кг. Тип груза: Гр."
+      },
+      {
+        "station": "Угрешская",
+        "address_distance": "0.69 км",
+        "cargo_type": "1х. Описание груза: 10x23x5 см - 1 шт. Вес - 1 кг. Объемный вес - 0.1 кг. Тип груза: Гр."
+      }
+    ]
+  },
+  {
+    "order_id": "NP158042713",
+    "price": 243,
+    "stops_count": 2,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.61 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Зорге",
+        "address_distance": "0.79 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
+  },
+  {
+    "order_id": "NP157985415",
+    "price": 1239,
+    "stops_count": 3,
+    "stops": [
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.66 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Окская",
+        "address_distance": "1.8 км",
+        "cargo_type": "до 1 кг. образцы"
+      },
+      {
+        "station": "Автозаводская",
+        "address_distance": "0.62 км",
+        "cargo_type": "до 1 кг. образцы"
+      }
+    ]
   }
 ]
