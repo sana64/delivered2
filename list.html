@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказы — как в приложении</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #333;
+            margin: 0;
+            padding: 16px;
+        }
+        .back-link {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 12px;
+            color: #888;
+            text-decoration: none;
+            border-bottom: 1px dotted #bbb;
+        }
+        .back-link:hover {
+            color: #4a90d9;
+            border-bottom-color: #4a90d9;
+        }
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            font-size: 22px;
+            margin: 0 0 16px;
+        }
+        .list {
+            max-width: 520px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 14px 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .card-date {
+            font-size: 13px;
+            color: #666;
+        }
+        .card-price {
+            font-weight: 700;
+            font-size: 17px;
+            color: #1a1a1a;
+        }
+        .card-time {
+            font-size: 14px;
+            color: #333;
+        }
+        .card-time .icon {
+            margin-right: 4px;
+        }
+        .card-route {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .card-route li {
+            font-size: 14px;
+            display: flex;
+            flex-direction: column;
+        }
+        .card-route .station {
+            font-weight: 600;
+        }
+        .card-route .distance {
+            font-size: 12px;
+            color: #888;
+            margin-top: 2px;
+        }
+        .card-cargo {
+            font-size: 13px;
+            color: #444;
+            background: #f0f0f0;
+            padding: 6px 10px;
+            border-radius: 8px;
+            align-self: flex-start;
+        }
+        .status-msg {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 14px;
+        }
+        .status-msg.error {
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="back-link" href="table.html">таблица</a>
+
+    <h1>Заказы</h1>
+
+    <div class="list" id="ordersList">
+        <div class="status-msg">Загрузка данных…</div>
+    </div>
+
+    <script>
+        function getTransportIcon(transport) {
+            if (transport === 'car') return '🚗';
+            if (transport === 'walk') return '🚶';
+            if (transport === 'walk_car') return '🚶🚗';
+            return '';
+        }
+
+        function formatDate(dateString, dayOfWeek) {
+            const date = new Date(dateString);
+            const formatted = date.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' });
+            return `${dayOfWeek}, ${formatted}`;
+        }
+
+        function renderList(orders) {
+            const container = document.getElementById('ordersList');
+            container.innerHTML = '';
+
+            if (!orders.length) {
+                container.innerHTML = '<div class="status-msg">Нет заказов</div>';
+                return;
+            }
+
+            orders.forEach(order => {
+                const card = document.createElement('div');
+                card.className = 'card';
+
+                const route = order.addresses.map(a => `
+                    <li>
+                        <span class="station">${a.sequence}. ${a.station}</span>
+                        <span class="distance">${a.distance_to_address_km} км от станции</span>
+                    </li>
+                `).join('');
+
+                card.innerHTML = `
+                    <div class="card-top">
+                        <div class="card-date">${formatDate(order.date, order.day_of_week)}</div>
+                        <div class="card-price">${order.price} ₽</div>
+                    </div>
+                    <div class="card-time">
+                        <span class="icon">${getTransportIcon(order.transport)}</span>
+                        ${order.arrival_time}
+                    </div>
+                    <ul class="card-route">${route}</ul>
+                    <div class="card-cargo">${order.cargo_details}</div>
+                `;
