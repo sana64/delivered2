@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказы — таблица</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .table-container {
+            overflow-x: auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 900px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+        }
+        th {
+            background-color: #fafafa;
+            font-weight: 600;
+            color: #555;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+        th.sortable {
+            cursor: pointer;
+            user-select: none;
+            position: relative;
+            padding-right: 26px;
+            white-space: nowrap;
+        }
+        th.sortable:hover {
+            color: #1a1a1a;
+            background-color: #f0f0f2;
+        }
+        th.sortable .arrow {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 10px;
+            color: #4a90d9;
+            opacity: 0;
+        }
+        th.sortable.active .arrow {
+            opacity: 1;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        tr:hover {
+            background-color: #fbfbfb;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 16px;
+            color: #1a1a1a;
+        }
+        .transport-icon {
+            font-size: 18px;
+        }
+        .address-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .address-list li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            display: flex;
+            flex-direction: column;
+        }
+        .station-name {
+            font-weight: 600;
+        }
+        .distance {
+            font-size: 12px;
+            color: #888;
+            margin-top: 2px;
+        }
+        .cargo {
+            font-size: 13px;
+            color: #444;
+            background: #f0f0f0;
+            padding: 4px 8px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+        .date-cell {
+            white-space: nowrap;
+        }
+        .time-cell {
+            white-space: nowrap;
+            font-size: 14px;
+        }
+        .row-num {
+            font-family: monospace;
+            color: #999;
+            font-size: 13px;
+            text-align: right;
+            width: 40px;
+        }
+        th.row-num {
+            text-align: right;
+        }
+        .app-link {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 12px;
+            color: #888;
+            text-decoration: none;
+            border-bottom: 1px dotted #bbb;
+        }
+        .app-link:hover {
+            color: #4a90d9;
+            border-bottom-color: #4a90d9;
+        }
+        .status-msg {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 14px;
+        }
+        .status-msg.error {
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="app-link" href="list.html">смотреть как в приложении</a>
+
+    <h1>Список заказов</h1>
+
+    <div class="table-container">
+        <table id="ordersTable">
+            <thead>
+                <tr>
+                    <th class="row-num sortable" data-sort="index">№<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="date">Дата<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="price">Стоимость<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="transport">Тип<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="arrival_time">Время прибытия<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="station">Адреса<span class="arrow"></span></th>
+                    <th class="sortable" data-sort="cargo">Груз<span class="arrow"></span></th>
+                </tr>
+            </thead>
+            <tbody id="ordersBody">
+                <tr><td colspan="7" class="status-msg">Загрузка данных…</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        let ordersData = [];
+        let sortState = { key: null, dir: 0 };
+
+        function formatDate(dateString, dayOfWeek) {
+            const options = { day: 'numeric', month: 'short' };
+            const date = new Date(dateString);
+            const formattedDate = date.toLocaleDateString('ru-RU', options);
+            return `<div>${dayOfWeek}</div><div style="font-size:12px; color:#666;">${formattedDate}</div>`;
+        }
+
+        function getTransportIcon(transport) {
+            if (transport === 'car') return '🚗';
+            if (transport === 'walk') return '🚶';
+            if (transport === 'walk_car') return '🚶🚗';
+            return '';
+        }
+
+        function renderAddresses(addresses) {
+            let html = '<ul class="address-list">';
+            addresses.forEach(addr => {
+                html += `
+                    <li>
+                        <span class="station-name">${addr.sequence}. ${addr.station}</span>
+                        <span class="distance">${addr.distance_to_address_km} км от станции</span>
+                    </li>
+                `;
+            });
+            html += '</ul>';
+            return html;
+        }
+
+        function getSortValue(order, key) {
+            switch (key) {
+                case 'index':        return order.__index;
+                case 'date':         return order.date;
+                case 'price':        return order.price;
+                case 'transport':    return order.transport || '';
+                case 'arrival_time': return order.arrival_time || '';
+                case 'station':      return order.addresses && order.addresses[0] ? order.addresses[0].station : '';
+                case 'cargo':        return order.cargo_details || '';
+                default:             return '';
+            }
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('ordersBody');
+            tbody.innerHTML = '';
+
+            let rows = ordersData.map((o, i) => ({ ...o, __index: i }));
+
+            if (sortState.key && sortState.dir !== 0) {
+                const k = sortState.key;
+                const d = sortState.dir;
+                rows.sort((a, b) => {
+                    const va = getSortValue(a, k);
+                    const vb = getSortValue(b, k);
+                    if (va < vb) return -1 * d;
+                    if (va > vb) return 1 * d;
+                    return 0;
+                });
+            }
+
+            rows.forEach(order => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="row-num">${order.__index + 1}</td>
+                    <td class="date-cell">${formatDate(order.date, order.day_of_week)}</td>
+                    <td class="price">${order.price} ₽</td>
+                    <td class="transport-icon">${getTransportIcon(order.transport)}</td>
+                    <td class="time-cell">${order.arrival_time}</td>
+                    <td>${renderAddresses(order.addresses)}</td>
+                    <td><span class="cargo">${order.cargo_details}</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            updateArrows();
+        }
+
+        function updateArrows() {
+            document.querySelectorAll('#ordersTable th.sortable').forEach(th => {
+                const arrow = th.querySelector('.arrow');
+                const isActive = th.dataset.sort === sortState.key && sortState.dir !== 0;
+                th.classList.toggle('active', isActive);
+                if (!arrow) return;
+                if (!isActive) arrow.textContent = '';
+                else arrow.textContent = sortState.dir === 1 ? '▲' : '▼';
+            });
+        }
+
+        function onHeaderClick(e) {
+            const th = e.currentTarget;
+            const key = th.dataset.sort;
+            if (!key) return;
+
+            if (sortState.key !== key) {
+                sortState = { key, dir: 1 };
+            } else {
+                if (sortState.dir === 1) sortState.dir = -1;
+                else if (sortState.dir === -1) sortState.dir = 0;
+                else sortState.dir = 1;
+            }
+
+            if (sortState.dir === 0) sortState.key = null;
+
+            renderTable();
+        }
+
+        async function loadOrders() {
+            const tbody = document.getElementById('ordersBody');
+            try {
+                const response = await fetch('orders.json');
+                if (!response.ok) throw new Error('HTTP ' + response.status);
+                ordersData = await response.json();
+                renderTable();
+            } catch (err) {
+                console.error(err);
+                tbody.innerHTML = `<tr><td colspan="7" class="status-msg error">
+                    Не удалось загрузить orders.json.<br>
+                    Откройте страницу через локальный сервер (например, <code>python -m http.server</code>), 
+                    а не двойным кликом из file://.
+                </td></tr>`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('#ordersTable th.sortable').forEach(th => {
+                th.addEventListener('click', onHeaderClick);
+            });
+            loadOrders();
+        });
+    </script>
+</body>
+</html>
